@@ -6,9 +6,9 @@ export default function EmployeeLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div>
+    <div className="flex min-h-screen bg-white">
       <EmployeeSidebar />
-      <main>{children}</main>
+      <main className="flex-1 p-8">{children}</main>
     </div>
   );
 }

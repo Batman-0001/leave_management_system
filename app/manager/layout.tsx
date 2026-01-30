@@ -6,9 +6,9 @@ export default function ManagerLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div>
+    <div className="flex min-h-screen bg-white">
       <ManagerSidebar />
-      <main>{children}</main>
+      <main className="flex-1 p-8">{children}</main>
     </div>
   );
 }
